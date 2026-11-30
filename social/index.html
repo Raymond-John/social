@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOCIAL — Home</title>
+  <meta name="description" content="The SOCIAL home feed. Photos, short films, and notes from people you follow.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/icons/logo.svg" alt="">
+        <span class="brand-word">SOCIAL</span>
+      </a>
+      <nav class="side-nav" aria-label="Primary">
+        <a class="side-link" data-nav="home" data-label="Home" href="index.html"><span class="nav-icon"><i class="bi bi-house-door icon-line"></i><i class="bi bi-house-door-fill icon-fill"></i></span><span class="label">Home</span></a>
+        <button class="side-link js-open-search" type="button" data-nav="search" data-label="Search"><span class="nav-icon"><i class="bi bi-search"></i></span><span class="label">Search</span></button>
+        <a class="side-link" data-nav="explore" data-label="Explore" href="explore.html"><span class="nav-icon"><i class="bi bi-compass icon-line"></i><i class="bi bi-compass-fill icon-fill"></i></span><span class="label">Explore</span></a>
+        <a class="side-link" data-nav="reels" data-label="Reels" href="reels.html"><span class="nav-icon"><i class="bi bi-camera-reels icon-line"></i><i class="bi bi-camera-reels-fill icon-fill"></i></span><span class="label">Reels</span></a>
+        <a class="side-link" data-nav="messages" data-label="Messages" href="messages.html"><span class="nav-icon"><i class="bi bi-chat-dots icon-line"></i><i class="bi bi-chat-dots-fill icon-fill"></i></span><span class="label">Messages</span></a>
+        <a class="side-link" data-nav="notifications" data-label="Notifications" href="notifications.html"><span class="nav-icon"><i class="bi bi-heart icon-line"></i><i class="bi bi-heart-fill icon-fill"></i><span class="dot"></span></span><span class="label">Notifications</span></a>
+        <button class="side-link js-open-create" type="button" data-label="Create"><span class="nav-icon"><i class="bi bi-plus-square icon-line"></i><i class="bi bi-plus-square-fill icon-fill"></i></span><span class="label">Create</span></button>
+        <a class="side-link" data-nav="profile" data-label="Profile" href="profile.html"><span class="nav-icon"><img class="nav-avatar" data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></span><span class="label">Profile</span></a>
+      </nav>
+      <div class="side-foot">
+        <div class="menu" id="moreMenu" hidden>
+          <a href="settings.html"><i class="bi bi-gear"></i> Settings</a>
+          <a href="admin/index.html"><i class="bi bi-sliders"></i> Studio</a>
+          <button type="button" id="openSaved"><i class="bi bi-bookmark"></i> Saved</button>
+          <button type="button" class="js-logout"><i class="bi bi-box-arrow-right"></i> Log out</button>
+        </div>
+        <button class="side-link" type="button" id="moreButton" data-label="More" aria-expanded="false"><span class="nav-icon"><i class="bi bi-list"></i></span><span class="label">More</span></button>
+        <button class="side-link" type="button" id="collapseNav" data-label="Collapse menu"><span class="nav-icon"><i class="bi bi-layout-sidebar"></i></span><span class="label">Collapse</span></button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="app">
+    <header class="mobile-top">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/logo.svg" alt=""><span class="brand-word">SOCIAL</span></a>
+      <div class="mobile-actions">
+        <button class="icon-button js-open-search" type="button" aria-label="Search"><i class="bi bi-search"></i></button>
+        <a class="icon-button" href="notifications.html" aria-label="Notifications"><i class="bi bi-heart"></i></a>
+        <a class="icon-button" href="messages.html" aria-label="Messages"><i class="bi bi-chat-dots"></i></a>
+      </div>
+    </header>
+
+    <div class="stage">
+      <main id="main" class="page">
+        <section class="stories" aria-label="Stories">
+          <div class="story story-self" id="yourStory">
+            <span class="story-ring">
+              <img data-me="avatar" src="assets/images/avatar-alex.jpg" alt="">
+              <button class="plus" id="addStory" type="button" aria-label="Add to your story"><i class="bi bi-plus"></i></button>
+            </span>
+            <span class="story-name">Your story</span>
+          </div>
+          <button class="story" type="button" data-story="maya" data-index="0"><span class="story-ring"><img src="assets/images/avatar-maya.jpg" alt=""></span><span class="story-name">maya.chen</span></button>
+          <button class="story" type="button" data-story="jordan" data-index="1"><span class="story-ring"><img src="assets/images/avatar-jordan.jpg" alt=""></span><span class="story-name">jordan.lee</span></button>
+          <button class="story" type="button" data-story="lena" data-index="2"><span class="story-ring"><img src="assets/images/avatar-lena.jpg" alt=""></span><span class="story-name">lena.okoye</span></button>
+          <button class="story" type="button" data-story="sofia" data-index="3"><span class="story-ring"><img src="assets/images/avatar-sofia.jpg" alt=""></span><span class="story-name">sofia.alves</span></button>
+          <button class="story" type="button" data-story="noah" data-index="4"><span class="story-ring"><img src="assets/images/avatar-noah.jpg" alt=""></span><span class="story-name">noah.kline</span></button>
+          <button class="story" type="button" data-story="aria" data-index="5"><span class="story-ring"><img src="assets/images/avatar-aria.jpg" alt=""></span><span class="story-name">aria.patel</span></button>
+          <button class="story" type="button" data-story="ethan" data-index="6"><span class="story-ring"><img src="assets/images/avatar-ethan.jpg" alt=""></span><span class="story-name">ethan.brooks</span></button>
+          <input id="storyFile" type="file" accept="image/*" hidden>
+        </section>
+
+        <div id="feed">
+          <article class="post" id="post-p1" data-id="p1" data-user="maya.chen" data-avatar="assets/images/avatar-maya.jpg" data-caption="Late light on the water. The city feels softer after seven.">
+            <header class="post-head">
+              <a class="post-user" href="profile.html?u=maya.chen"><img class="avatar" src="assets/images/avatar-maya.jpg" alt=""><span class="post-user-text"><strong class="username">maya.chen <i class="bi bi-patch-check-fill verified" aria-label="Notable"></i></strong><span class="location">Lisbon, Portugal</span></span></a>
+              <button class="menu-btn js-more" type="button" aria-label="More"><i class="bi bi-three-dots"></i></button>
+            </header>
+            <div class="post-media"><img src="assets/images/post-15.jpg" alt="A quiet canal at dusk"></div>
+            <div class="post-actions">
+              <div class="post-actions-left">
+                <button class="action-btn like-btn" type="button" aria-label="Like" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <button class="action-btn js-comment" type="button" aria-label="Comment"><i class="bi bi-chat"></i></button>
+                <button class="action-btn js-share" type="button" aria-label="Share"><i class="bi bi-send"></i></button>
+              </div>
+              <button class="action-btn save-btn" type="button" aria-label="Save" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+            </div>
+            <div class="post-body">
+              <p class="like-count"><span class="js-like-count" data-base="1284">1,284</span> likes</p>
+              <p class="caption"><a href="profile.html?u=maya.chen"><strong>maya.chen</strong></a> <span class="caption-text">Late light on the water. The city feels softer after seven.</span> <a class="hash" href="explore.html?q=lisbon">#lisbon</a> <a class="hash" href="explore.html?q=eveningwalk">#eveningwalk</a></p>
+              <p class="comment-preview"><a href="profile.html?u=jordan.lee"><strong>jordan.lee</strong></a> The light in this is unreal.</p>
+              <button class="view-comments js-comment" type="button">View all <span class="js-comment-count">2</span> comments</button>
+              <time class="post-time" datetime="2026-11-30T16:00:00">2 hours ago</time>
+            </div>
+          </article>
+
+          <article class="post" id="post-p2" data-id="p2" data-user="jordan.lee" data-avatar="assets/images/avatar-jordan.jpg" data-caption="New beans from the roaster downstairs. Cardamom, cocoa, a little smoke.">
+            <header class="post-head">
+              <a class="post-user" href="profile.html?u=jordan.lee"><img class="avatar" src="assets/images/avatar-jordan.jpg" alt=""><span class="post-user-text"><strong class="username">jordan.lee</strong><span class="location">Seattle, Washington</span></span></a>
+              <button class="menu-btn js-more" type="button" aria-label="More"><i class="bi bi-three-dots"></i></button>
+            </header>
+            <div class="post-media"><img src="assets/images/post-03.jpg" alt="A cup of coffee on a wooden table"></div>
+            <div class="post-actions">
+              <div class="post-actions-left">
+                <button class="action-btn like-btn" type="button" aria-label="Like" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <button class="action-btn js-comment" type="button" aria-label="Comment"><i class="bi bi-chat"></i></button>
+                <button class="action-btn js-share" type="button" aria-label="Share"><i class="bi bi-send"></i></button>
+              </div>
+              <button class="action-btn save-btn" type="button" aria-label="Save" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+            </div>
+            <div class="post-body">
+              <p class="like-count"><span class="js-like-count" data-base="842">842</span> likes</p>
+              <p class="caption"><a href="profile.html?u=jordan.lee"><strong>jordan.lee</strong></a> <span class="caption-text">New beans from the roaster downstairs. Cardamom, cocoa, a little smoke.</span> <a class="hash" href="explore.html?q=coffee">#coffee</a></p>
+              <p class="comment-preview"><a href="profile.html?u=sofia.alves"><strong>sofia.alves</strong></a> That cardamom note sounds perfect.</p>
+              <button class="view-comments js-comment" type="button">View all <span class="js-comment-count">1</span> comments</button>
+              <time class="post-time">5 hours ago</time>
+            </div>
+          </article>
+
+          <article class="post" id="post-p3" data-id="p3" data-user="lena.okoye" data-avatar="assets/images/avatar-lena.jpg" data-caption="The water went glass-flat just before sunset.">
+            <header class="post-head">
+              <a class="post-user" href="profile.html?u=lena.okoye"><img class="avatar" src="assets/images/avatar-lena.jpg" alt=""><span class="post-user-text"><strong class="username">lena.okoye <i class="bi bi-patch-check-fill verified" aria-label="Notable"></i></strong><span class="location">Amalfi Coast</span></span></a>
+              <button class="menu-btn js-more" type="button" aria-label="More"><i class="bi bi-three-dots"></i></button>
+            </header>
+            <div class="post-media portrait"><img src="assets/images/post-01.jpg" alt="Calm sea under a pale sky"></div>
+            <div class="post-actions">
+              <div class="post-actions-left">
+                <button class="action-btn like-btn" type="button" aria-label="Like" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <button class="action-btn js-comment" type="button" aria-label="Comment"><i class="bi bi-chat"></i></button>
+                <button class="action-btn js-share" type="button" aria-label="Share"><i class="bi bi-send"></i></button>
+              </div>
+              <button class="action-btn save-btn" type="button" aria-label="Save" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+            </div>
+            <div class="post-body">
+              <p class="like-count"><span class="js-like-count" data-base="18420">18,420</span> likes</p>
+              <p class="caption"><a href="profile.html?u=lena.okoye"><strong>lena.okoye</strong></a> <span class="caption-text">The water went glass-flat just before sunset.</span> <a class="hash" href="explore.html?q=coast">#coast</a> <a class="hash" href="explore.html?q=filmstill">#filmstill</a></p>
+              <p class="comment-preview"><a href="profile.html?u=maya.chen"><strong>maya.chen</strong></a> I can hear how quiet it was.</p>
+              <button class="view-comments js-comment" type="button">View all <span class="js-comment-count">1</span> comments</button>
+              <time class="post-time">8 hours ago</time>
+            </div>
+          </article>
+
+          <article class="post" id="post-p4" data-id="p4" data-user="noah.kline" data-avatar="assets/images/avatar-noah.jpg" data-caption="Sunday sauce, three hours, worth it.">
+            <header class="post-head">
+              <a class="post-user" href="profile.html?u=noah.kline"><img class="avatar" src="assets/images/avatar-noah.jpg" alt=""><span class="post-user-text"><strong class="username">noah.kline</strong><span class="location">Home kitchen</span></span></a>
+              <button class="menu-btn js-more" type="button" aria-label="More"><i class="bi bi-three-dots"></i></button>
+            </header>
+            <div class="post-media"><img src="assets/images/post-04.jpg" alt="A plated meal on a dark table"></div>
+            <div class="post-actions">
+              <div class="post-actions-left">
+                <button class="action-btn like-btn" type="button" aria-label="Like" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <button class="action-btn js-comment" type="button" aria-label="Comment"><i class="bi bi-chat"></i></button>
+                <button class="action-btn js-share" type="button" aria-label="Share"><i class="bi bi-send"></i></button>
+              </div>
+              <button class="action-btn save-btn" type="button" aria-label="Save" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+            </div>
+            <div class="post-body">
+              <p class="like-count"><span class="js-like-count" data-base="356">356</span> likes</p>
+              <p class="caption"><a href="profile.html?u=noah.kline"><strong>noah.kline</strong></a> <span class="caption-text">Sunday sauce, three hours, worth it.</span> <a class="hash" href="explore.html?q=sundaytable">#sundaytable</a></p>
+              <p class="comment-preview"><a href="profile.html?u=priya.shah"><strong>priya.shah</strong></a> Three hours well spent.</p>
+              <button class="view-comments js-comment" type="button">View all <span class="js-comment-count">1</span> comments</button>
+              <time class="post-time">1 day ago</time>
+            </div>
+          </article>
+
+          <article class="post" id="post-p5" data-id="p5" data-user="sofia.alves" data-avatar="assets/images/avatar-sofia.jpg" data-caption="Fitting notes from this morning. Wool, bone buttons, one pocket moved.">
+            <header class="post-head">
+              <a class="post-user" href="profile.html?u=sofia.alves"><img class="avatar" src="assets/images/avatar-sofia.jpg" alt=""><span class="post-user-text"><strong class="username">sofia.alves</strong><span class="location">Porto studio</span></span></a>
+              <button class="menu-btn js-more" type="button" aria-label="More"><i class="bi bi-three-dots"></i></button>
+            </header>
+            <div class="post-media portrait"><img src="assets/images/post-05.jpg" alt="A tailored yellow coat in a studio"></div>
+            <div class="post-actions">
+              <div class="post-actions-left">
+                <button class="action-btn like-btn" type="button" aria-label="Like" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <button class="action-btn js-comment" type="button" aria-label="Comment"><i class="bi bi-chat"></i></button>
+                <button class="action-btn js-share" type="button" aria-label="Share"><i class="bi bi-send"></i></button>
+              </div>
+              <button class="action-btn save-btn" type="button" aria-label="Save" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+            </div>
+            <div class="post-body">
+              <p class="like-count"><span class="js-like-count" data-base="2104">2,104</span> likes</p>
+              <p class="caption"><a href="profile.html?u=sofia.alves"><strong>sofia.alves</strong></a> <span class="caption-text">Fitting notes from this morning. Wool, bone buttons, one pocket moved.</span> <a class="hash" href="explore.html?q=atelier">#atelier</a></p>
+              <p class="comment-preview"><a href="profile.html?u=lena.okoye"><strong>lena.okoye</strong></a> The pocket move makes the whole coat.</p>
+              <button class="view-comments js-comment" type="button">View all <span class="js-comment-count">1</span> comments</button>
+              <time class="post-time">1 day ago</time>
+            </div>
+          </article>
+
+          <article class="post" id="post-p6" data-id="p6" data-user="ethan.brooks" data-avatar="assets/images/avatar-ethan.jpg" data-type="video" data-video="assets/videos/reel-2.mp4" data-caption="Night drive, windows down.">
+            <header class="post-head">
+              <a class="post-user" href="profile.html?u=ethan.brooks"><img class="avatar" src="assets/images/avatar-ethan.jpg" alt=""><span class="post-user-text"><strong class="username">ethan.brooks</strong><span class="location">Highway 1</span></span></a>
+              <button class="menu-btn js-more" type="button" aria-label="More"><i class="bi bi-three-dots"></i></button>
+            </header>
+            <div class="post-media">
+              <video src="assets/videos/reel-2.mp4" poster="assets/images/post-11.jpg" playsinline loop muted preload="metadata"></video>
+              <button class="media-btn play-toggle" type="button" aria-label="Play video"><i class="bi bi-play-fill"></i></button>
+              <button class="media-btn sound-toggle" type="button" aria-label="Unmute"><i class="bi bi-volume-mute-fill"></i></button>
+            </div>
+            <div class="post-actions">
+              <div class="post-actions-left">
+                <button class="action-btn like-btn" type="button" aria-label="Like" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <button class="action-btn js-comment" type="button" aria-label="Comment"><i class="bi bi-chat"></i></button>
+                <button class="action-btn js-share" type="button" aria-label="Share"><i class="bi bi-send"></i></button>
+              </div>
+              <button class="action-btn save-btn" type="button" aria-label="Save" aria-pressed="false"><i class="bi bi-bookmark"></i></button>
+            </div>
+            <div class="post-body">
+              <p class="like-count"><span class="js-like-count" data-base="980">980</span> likes</p>
+              <p class="caption"><a href="profile.html?u=ethan.brooks"><strong>ethan.brooks</strong></a> <span class="caption-text">Night drive, windows down.</span> <a class="hash" href="explore.html?q=night">#night</a></p>
+              <p class="comment-preview"><a href="profile.html?u=sam.okonkwo"><strong>sam.okonkwo</strong></a> The score on this drive is stuck in my head.</p>
+              <button class="view-comments js-comment" type="button">View all <span class="js-comment-count">1</span> comments</button>
+              <time class="post-time">2 days ago</time>
+            </div>
+          </article>
+        </div>
+      </main>
+
+      <aside class="rightbar">
+        <div class="me-card">
+          <a href="profile.html"><img class="avatar-lg" data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></a>
+          <div>
+            <a class="username" data-me="username" href="profile.html">alexmorgan</a>
+            <span class="sub" data-me="name">Alex Morgan</span>
+          </div>
+          <a class="text-button" href="login.html">Switch</a>
+        </div>
+        <div class="side-head"><span>Suggested for you</span><a href="explore.html">See all</a></div>
+        <div class="person-row"><a href="profile.html?u=lena.okoye"><img class="avatar-sm" src="assets/images/avatar-lena.jpg" alt=""></a><div><a class="username" href="profile.html?u=lena.okoye">lena.okoye</a><span class="sub">Coastal film</span></div><button class="text-button btn-follow" type="button" data-user="lena.okoye">Follow</button></div>
+        <div class="person-row"><a href="profile.html?u=noah.kline"><img class="avatar-sm" src="assets/images/avatar-noah.jpg" alt=""></a><div><a class="username" href="profile.html?u=noah.kline">noah.kline</a><span class="sub">Suggested for you</span></div><button class="text-button btn-follow" type="button" data-user="noah.kline">Follow</button></div>
+        <div class="person-row"><a href="profile.html?u=aria.patel"><img class="avatar-sm" src="assets/images/avatar-aria.jpg" alt=""></a><div><a class="username" href="profile.html?u=aria.patel">aria.patel</a><span class="sub">New to SOCIAL</span></div><button class="text-button btn-follow" type="button" data-user="aria.patel">Follow</button></div>
+        <div class="person-row"><a href="profile.html?u=leo.martin"><img class="avatar-sm" src="assets/images/avatar-leo.jpg" alt=""></a><div><a class="username" href="profile.html?u=leo.martin">leo.martin</a><span class="sub">Architecture</span></div><button class="text-button btn-follow" type="button" data-user="leo.martin">Follow</button></div>
+        <div class="person-row"><a href="profile.html?u=nina.berg"><img class="avatar-sm" src="assets/images/avatar-nina.jpg" alt=""></a><div><a class="username" href="profile.html?u=nina.berg">nina.berg</a><span class="sub">Popular</span></div><button class="text-button btn-follow" type="button" data-user="nina.berg">Follow</button></div>
+        <div class="side-head"><span>Trending</span></div>
+        <a class="trend-row" href="explore.html?q=coast"><img src="assets/images/post-01.jpg" alt=""><span><strong>Coastal walks</strong><span>12.4k posts this week</span></span></a>
+        <a class="trend-row" href="explore.html?q=night"><img src="assets/images/post-19.jpg" alt=""><span><strong>Night markets</strong><span>Conversations in Explore</span></span></a>
+        <a class="trend-row" href="explore.html?q=atelier"><img src="assets/images/post-05.jpg" alt=""><span><strong>Studio tailoring</strong><span>Quiet fashion notes</span></span></a>
+        <footer class="fine-print">
+          <button type="button" data-about="about">About</button>
+          <button type="button" data-about="help">Help</button>
+          <button type="button" data-about="privacy">Privacy</button>
+          <button type="button" data-about="terms">Terms</button>
+          <button type="button" data-about="locations">Locations</button>
+          <button type="button" data-about="language">Language</button>
+          <div>© 2026 SOCIAL</div>
+        </footer>
+      </aside>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Mobile">
+    <a data-nav="home" href="index.html" aria-label="Home"><i class="bi bi-house-door icon-line"></i><i class="bi bi-house-door-fill icon-fill"></i></a>
+    <a data-nav="explore" href="explore.html" aria-label="Explore"><i class="bi bi-compass icon-line"></i><i class="bi bi-compass-fill icon-fill"></i></a>
+    <a data-nav="reels" href="reels.html" aria-label="Reels"><i class="bi bi-camera-reels icon-line"></i><i class="bi bi-camera-reels-fill icon-fill"></i></a>
+    <button class="js-open-create" type="button" aria-label="Create"><i class="bi bi-plus-square"></i></button>
+    <a data-nav="profile" href="profile.html" aria-label="Profile"><img data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></a>
+  </nav>
+
+  <script type="application/json" id="storiesData">
+  [
+    {"id":"maya","username":"maya.chen","name":"Maya Chen","avatar":"assets/images/avatar-maya.jpg","time":"2h","slides":[{"src":"assets/images/post-15.jpg","caption":"Evening in Lisbon"},{"src":"assets/images/post-06.jpg","caption":"One more block"}]},
+    {"id":"jordan","username":"jordan.lee","name":"Jordan Lee","avatar":"assets/images/avatar-jordan.jpg","time":"4h","slides":[{"src":"assets/images/post-03.jpg","caption":"First cup"},{"src":"assets/images/post-17.jpg","caption":"The room before service"}]},
+    {"id":"lena","username":"lena.okoye","name":"Lena Okoye","avatar":"assets/images/avatar-lena.jpg","time":"6h","slides":[{"src":"assets/images/post-01.jpg","caption":"Glass water"},{"src":"assets/images/post-08.jpg","caption":"The long way home"}]},
+    {"id":"sofia","username":"sofia.alves","name":"Sofia Alves","avatar":"assets/images/avatar-sofia.jpg","time":"8h","slides":[{"src":"assets/images/post-05.jpg","caption":"Morning fitting"},{"src":"assets/images/post-16.jpg","caption":"Fabric run"}]},
+    {"id":"noah","username":"noah.kline","name":"Noah Kline","avatar":"assets/images/avatar-noah.jpg","time":"12h","slides":[{"src":"assets/images/post-09.jpg","caption":"Set the table early"}]},
+    {"id":"aria","username":"aria.patel","name":"Aria Patel","avatar":"assets/images/avatar-aria.jpg","time":"1d","slides":[{"src":"assets/images/post-24.jpg","caption":"Market flowers"},{"src":"assets/images/post-14.jpg","caption":"After the rain"}]},
+    {"id":"ethan","username":"ethan.brooks","name":"Ethan Brooks","avatar":"assets/images/avatar-ethan.jpg","time":"1d","slides":[{"src":"assets/images/post-11.jpg","caption":"Last light on the ridge"},{"src":"assets/images/post-19.jpg","caption":"City, later"}]}
+  ]
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/feed.js"></script>
+  <script src="assets/js/stories.js"></script>
+</body>
+</html>

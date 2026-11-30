@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOCIAL — Settings</title>
+  <meta name="description" content="Account settings for SOCIAL.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="settings">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/logo.svg" alt=""><span class="brand-word">SOCIAL</span></a>
+      <nav class="side-nav" aria-label="Primary">
+        <a class="side-link" data-nav="home" data-label="Home" href="index.html"><span class="nav-icon"><i class="bi bi-house-door icon-line"></i><i class="bi bi-house-door-fill icon-fill"></i></span><span class="label">Home</span></a>
+        <button class="side-link js-open-search" type="button" data-nav="search" data-label="Search"><span class="nav-icon"><i class="bi bi-search"></i></span><span class="label">Search</span></button>
+        <a class="side-link" data-nav="explore" data-label="Explore" href="explore.html"><span class="nav-icon"><i class="bi bi-compass icon-line"></i><i class="bi bi-compass-fill icon-fill"></i></span><span class="label">Explore</span></a>
+        <a class="side-link" data-nav="reels" data-label="Reels" href="reels.html"><span class="nav-icon"><i class="bi bi-camera-reels icon-line"></i><i class="bi bi-camera-reels-fill icon-fill"></i></span><span class="label">Reels</span></a>
+        <a class="side-link" data-nav="messages" data-label="Messages" href="messages.html"><span class="nav-icon"><i class="bi bi-chat-dots icon-line"></i><i class="bi bi-chat-dots-fill icon-fill"></i></span><span class="label">Messages</span></a>
+        <a class="side-link" data-nav="notifications" data-label="Notifications" href="notifications.html"><span class="nav-icon"><i class="bi bi-heart icon-line"></i><i class="bi bi-heart-fill icon-fill"></i><span class="dot"></span></span><span class="label">Notifications</span></a>
+        <button class="side-link js-open-create" type="button" data-label="Create"><span class="nav-icon"><i class="bi bi-plus-square icon-line"></i><i class="bi bi-plus-square-fill icon-fill"></i></span><span class="label">Create</span></button>
+        <a class="side-link" data-nav="profile" data-label="Profile" href="profile.html"><span class="nav-icon"><img class="nav-avatar" data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></span><span class="label">Profile</span></a>
+      </nav>
+      <div class="side-foot">
+        <div class="menu" id="moreMenu" hidden>
+          <a href="settings.html"><i class="bi bi-gear"></i> Settings</a>
+          <a href="admin/index.html"><i class="bi bi-sliders"></i> Studio</a>
+          <button type="button" id="openSaved"><i class="bi bi-bookmark"></i> Saved</button>
+          <button type="button" class="js-logout"><i class="bi bi-box-arrow-right"></i> Log out</button>
+        </div>
+        <button class="side-link" type="button" id="moreButton" data-label="More" aria-expanded="false"><span class="nav-icon"><i class="bi bi-list"></i></span><span class="label">More</span></button>
+        <button class="side-link" type="button" id="collapseNav" data-label="Collapse menu"><span class="nav-icon"><i class="bi bi-layout-sidebar"></i></span><span class="label">Collapse</span></button>
+      </div>
+    </div>
+  </aside>
+  <div class="app">
+    <header class="mobile-top">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/logo.svg" alt=""><span class="brand-word">SOCIAL</span></a>
+      <div class="mobile-actions">
+        <a class="icon-button" href="profile.html" aria-label="Profile"><i class="bi bi-person"></i></a>
+      </div>
+    </header>
+    <div class="stage">
+      <main id="main" class="page">
+        <h1 class="page-title">Settings</h1>
+        <div class="settings-card">
+          <nav class="settings-nav" aria-label="Settings">
+            <button type="button" data-panel="edit" class="is-active"><i class="bi bi-person"></i> Edit profile</button>
+            <button type="button" data-panel="password"><i class="bi bi-key"></i> Change password</button>
+            <button type="button" data-panel="privacy"><i class="bi bi-lock"></i> Privacy</button>
+            <button type="button" data-panel="notifications"><i class="bi bi-bell"></i> Notifications</button>
+            <button type="button" data-panel="account"><i class="bi bi-sliders"></i> Account</button>
+            <button type="button" data-panel="blocked"><i class="bi bi-person-x"></i> Blocked accounts</button>
+            <button type="button" data-panel="logout"><i class="bi bi-box-arrow-right"></i> Log out</button>
+          </nav>
+          <div>
+            <section class="settings-panel" data-panel="edit">
+              <h2>Edit profile</h2>
+              <p class="lead">This stays in your browser. It is not sent to a server.</p>
+              <form id="profileForm">
+                <div class="edit-photo">
+                  <img id="editAvatar" src="assets/images/avatar-alex.jpg" alt="">
+                  <div>
+                    <strong data-me="username">alexmorgan</strong>
+                    <div><button class="text-button" id="changePhoto" type="button">Change photo</button></div>
+                    <input id="photoInput" type="file" accept="image/*" hidden>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <label for="editName">Name</label>
+                  <input class="form-control" id="editName" name="name" autocomplete="name">
+                </div>
+                <div class="form-row">
+                  <label for="editUser">Username</label>
+                  <input class="form-control" id="editUser" name="username" autocomplete="username">
+                  <p class="field-error" id="userError" hidden></p>
+                </div>
+                <div class="form-row">
+                  <label for="editSite">Website</label>
+                  <input class="form-control" id="editSite" name="website" placeholder="yoursite.com">
+                </div>
+                <div class="form-row">
+                  <label for="editBio">Bio</label>
+                  <textarea class="form-control" id="editBio" name="bio" maxlength="150"></textarea>
+                </div>
+                <div class="form-row">
+                  <label for="editEmail">Email</label>
+                  <input class="form-control" id="editEmail" name="email" type="email" autocomplete="email">
+                </div>
+                <button class="button button-primary" type="submit">Save profile</button>
+              </form>
+            </section>
+            <section class="settings-panel" data-panel="password" hidden>
+              <h2>Change password</h2>
+              <p class="lead">Checked on this page only. The new password is not stored.</p>
+              <form id="passwordForm">
+                <div class="form-row">
+                  <label for="currentPassword">Current password</label>
+                  <div class="pass-wrap">
+                    <input class="form-control" id="currentPassword" type="password" autocomplete="current-password">
+                    <button class="icon-button js-reveal" type="button" data-target="currentPassword" aria-label="Show password"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <label for="newPassword">New password</label>
+                  <div class="pass-wrap">
+                    <input class="form-control" id="newPassword" type="password" autocomplete="new-password">
+                    <button class="icon-button js-reveal" type="button" data-target="newPassword" aria-label="Show password"><i class="bi bi-eye"></i></button>
+                  </div>
+                </div>
+                <div class="form-row">
+                  <label for="confirmPassword">Confirm new password</label>
+                  <input class="form-control" id="confirmPassword" type="password" autocomplete="new-password">
+                </div>
+                <p class="field-error" id="passwordError" hidden></p>
+                <button class="button button-primary" type="submit">Update password</button>
+              </form>
+            </section>
+            <section class="settings-panel" data-panel="privacy" hidden>
+              <h2>Privacy</h2>
+              <p class="lead">Preferences are saved on this device.</p>
+              <div class="pref-row"><div><strong>Private account</strong><p>Only approved followers see your posts in a full product. Here it is a saved preference.</p></div><button class="switch" type="button" role="switch" aria-checked="false" data-pref="private" aria-label="Private account"></button></div>
+              <div class="pref-row"><div><strong>Activity status</strong><p>Show when you are active in messages.</p></div><button class="switch" type="button" role="switch" aria-checked="true" data-pref="activity" aria-label="Activity status"></button></div>
+              <div class="form-row" style="margin-top:18px">
+                <label for="messagePref">Who can message you</label>
+                <select class="form-select" id="messagePref"><option>People you follow</option><option>Everyone</option><option>No one</option></select>
+              </div>
+            </section>
+            <section class="settings-panel" data-panel="notifications" hidden>
+              <h2>Notifications</h2>
+              <p class="lead">Choose what this demo should highlight.</p>
+              <div class="pref-row"><div><strong>Likes</strong><p>When someone likes a post.</p></div><button class="switch" type="button" role="switch" aria-checked="true" data-pref="likes" aria-label="Like notifications"></button></div>
+              <div class="pref-row"><div><strong>Comments</strong><p>When someone comments or mentions you.</p></div><button class="switch" type="button" role="switch" aria-checked="true" data-pref="comments" aria-label="Comment notifications"></button></div>
+              <div class="pref-row"><div><strong>New followers</strong><p>When someone follows you.</p></div><button class="switch" type="button" role="switch" aria-checked="true" data-pref="follows" aria-label="Follower notifications"></button></div>
+              <div class="pref-row"><div><strong>Messages</strong><p>When you receive a message.</p></div><button class="switch" type="button" role="switch" aria-checked="true" data-pref="messages" aria-label="Message notifications"></button></div>
+            </section>
+            <section class="settings-panel" data-panel="account" hidden>
+              <h2>Account preferences</h2>
+              <p class="lead">Language is saved, and the interface stays in English in this demo.</p>
+              <div class="form-row">
+                <label for="langPref">Language</label>
+                <select class="form-select" id="langPref"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="pt">Português</option></select>
+              </div>
+              <div class="form-row">
+                <label for="accountEmail">Email</label>
+                <input class="form-control" id="accountEmail" value="alex@social.app" readonly>
+                <span class="hint">Shown for the demo account. Change it from Edit profile.</span>
+              </div>
+            </section>
+            <section class="settings-panel" data-panel="blocked" hidden>
+              <h2>Blocked accounts</h2>
+              <p class="lead">Unblock removes someone from this list in the browser.</p>
+              <div id="blockedList"></div>
+            </section>
+            <section class="settings-panel" data-panel="logout" hidden>
+              <h2>Log out</h2>
+              <p class="lead">This clears the demo session and returns you to the login screen. Likes and drafts already saved in the browser stay until you clear site data.</p>
+              <button class="button button-primary js-logout" type="button">Log out</button>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <nav class="bottom-nav" aria-label="Mobile">
+    <a data-nav="home" href="index.html" aria-label="Home"><i class="bi bi-house-door icon-line"></i><i class="bi bi-house-door-fill icon-fill"></i></a>
+    <a data-nav="explore" href="explore.html" aria-label="Explore"><i class="bi bi-compass icon-line"></i><i class="bi bi-compass-fill icon-fill"></i></a>
+    <a data-nav="reels" href="reels.html" aria-label="Reels"><i class="bi bi-camera-reels icon-line"></i><i class="bi bi-camera-reels-fill icon-fill"></i></a>
+    <button class="js-open-create" type="button" aria-label="Create"><i class="bi bi-plus-square"></i></button>
+    <a data-nav="profile" href="profile.html" aria-label="Profile"><img data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></a>
+  </nav>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

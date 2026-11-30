@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOCIAL — Messages</title>
+  <meta name="description" content="Private messages on SOCIAL.">
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="messages">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/logo.svg" alt=""><span class="brand-word">SOCIAL</span></a>
+      <nav class="side-nav" aria-label="Primary">
+        <a class="side-link" data-nav="home" data-label="Home" href="index.html"><span class="nav-icon"><i class="bi bi-house-door icon-line"></i><i class="bi bi-house-door-fill icon-fill"></i></span><span class="label">Home</span></a>
+        <button class="side-link js-open-search" type="button" data-nav="search" data-label="Search"><span class="nav-icon"><i class="bi bi-search"></i></span><span class="label">Search</span></button>
+        <a class="side-link" data-nav="explore" data-label="Explore" href="explore.html"><span class="nav-icon"><i class="bi bi-compass icon-line"></i><i class="bi bi-compass-fill icon-fill"></i></span><span class="label">Explore</span></a>
+        <a class="side-link" data-nav="reels" data-label="Reels" href="reels.html"><span class="nav-icon"><i class="bi bi-camera-reels icon-line"></i><i class="bi bi-camera-reels-fill icon-fill"></i></span><span class="label">Reels</span></a>
+        <a class="side-link" data-nav="messages" data-label="Messages" href="messages.html"><span class="nav-icon"><i class="bi bi-chat-dots icon-line"></i><i class="bi bi-chat-dots-fill icon-fill"></i></span><span class="label">Messages</span></a>
+        <a class="side-link" data-nav="notifications" data-label="Notifications" href="notifications.html"><span class="nav-icon"><i class="bi bi-heart icon-line"></i><i class="bi bi-heart-fill icon-fill"></i><span class="dot"></span></span><span class="label">Notifications</span></a>
+        <button class="side-link js-open-create" type="button" data-label="Create"><span class="nav-icon"><i class="bi bi-plus-square icon-line"></i><i class="bi bi-plus-square-fill icon-fill"></i></span><span class="label">Create</span></button>
+        <a class="side-link" data-nav="profile" data-label="Profile" href="profile.html"><span class="nav-icon"><img class="nav-avatar" data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></span><span class="label">Profile</span></a>
+      </nav>
+      <div class="side-foot">
+        <div class="menu" id="moreMenu" hidden>
+          <a href="settings.html"><i class="bi bi-gear"></i> Settings</a>
+          <a href="admin/index.html"><i class="bi bi-sliders"></i> Studio</a>
+          <button type="button" id="openSaved"><i class="bi bi-bookmark"></i> Saved</button>
+          <button type="button" class="js-logout"><i class="bi bi-box-arrow-right"></i> Log out</button>
+        </div>
+        <button class="side-link" type="button" id="moreButton" data-label="More" aria-expanded="false"><span class="nav-icon"><i class="bi bi-list"></i></span><span class="label">More</span></button>
+        <button class="side-link" type="button" id="collapseNav" data-label="Collapse menu"><span class="nav-icon"><i class="bi bi-layout-sidebar"></i></span><span class="label">Collapse</span></button>
+      </div>
+    </div>
+  </aside>
+  <div class="app">
+    <header class="mobile-top">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/logo.svg" alt=""><span class="brand-word">SOCIAL</span></a>
+      <div class="mobile-actions">
+        <button class="icon-button js-new-message" type="button" aria-label="New message"><i class="bi bi-pencil-square"></i></button>
+      </div>
+    </header>
+    <div class="stage">
+      <main id="main" class="page">
+        <section class="inbox">
+          <div class="inbox-list">
+            <header class="inbox-head">
+              <h1 data-me="username">alexmorgan</h1>
+              <button class="icon-button js-new-message" id="newMessageBtn" type="button" aria-label="New message"><i class="bi bi-pencil-square"></i></button>
+            </header>
+            <div class="inbox-tools">
+              <div class="search-field"><i class="bi bi-search"></i><input id="threadSearch" type="search" placeholder="Search" aria-label="Search conversations"></div>
+            </div>
+            <button class="requests-link" id="requestsBtn" type="button">Message requests <span class="count-pill">1</span></button>
+            <div id="requestPane" hidden>
+              <article class="request-card">
+                <img class="avatar" src="assets/images/avatar-leo.jpg" alt="">
+                <div>
+                  <strong>studio.north</strong>
+                  <p class="muted">Would you share this set with the studio?</p>
+                </div>
+                <div class="request-actions">
+                  <button class="button button-primary" id="acceptRequest" type="button">Accept</button>
+                  <button class="button button-muted" id="declineRequest" type="button">Delete</button>
+                </div>
+              </article>
+            </div>
+            <div class="thread-list" id="threadList">
+              <button class="thread is-unread" type="button" data-id="maya.chen"><img class="avatar" src="assets/images/avatar-maya.jpg" alt=""><span><strong>maya.chen</strong><span class="preview"><span>The tram was empty. Come anyway.</span><time>· 2h</time></span></span><span class="unread-dot" aria-label="Unread"></span></button>
+              <button class="thread" type="button" data-id="jordan.lee"><img class="avatar" src="assets/images/avatar-jordan.jpg" alt=""><span><strong>jordan.lee</strong><span class="preview"><span>I'll come by after the studio.</span><time>· 5h</time></span></span></button>
+              <button class="thread" type="button" data-id="lena.okoye"><img class="avatar" src="assets/images/avatar-lena.jpg" alt=""><span><strong>lena.okoye</strong><span class="preview"><span>I graded it warmer this morning.</span><time>· 1d</time></span></span></button>
+              <button class="thread is-unread" type="button" data-id="sofia.alves"><img class="avatar" src="assets/images/avatar-sofia.jpg" alt=""><span><strong>sofia.alves</strong><span class="preview"><span>Can you look at the bone buttons before Friday?</span><time>· 2d</time></span></span><span class="unread-dot" aria-label="Unread"></span></button>
+              <button class="thread" type="button" data-id="noah.kline"><img class="avatar" src="assets/images/avatar-noah.jpg" alt=""><span><strong>noah.kline</strong><span class="preview"><span>Sunday sauce is on. Bring bread.</span><time>· 3d</time></span></span></button>
+              <button class="thread" type="button" data-id="nina.berg"><img class="avatar" src="assets/images/avatar-nina.jpg" alt=""><span><strong>nina.berg</strong><span class="preview"><span>That window light at 4 is back. Come shoot?</span><time>· 4d</time></span></span></button>
+            </div>
+            <p class="empty-state" id="threadEmpty" hidden>No conversations match that search.</p>
+          </div>
+          <section class="chat" id="chatPane">
+            <header class="chat-head">
+              <div class="chat-user">
+                <button class="icon-button back-chat" id="backToInbox" type="button" aria-label="Back to conversations"><i class="bi bi-arrow-left"></i></button>
+                <img class="avatar" id="chatAvatar" src="assets/images/avatar-maya.jpg" alt="">
+                <div>
+                  <strong id="chatName">Maya Chen</strong>
+                  <span id="chatStatus">Choose a conversation</span>
+                  <a id="chatUser" class="visually-hidden" href="profile.html">profile</a>
+                </div>
+              </div>
+              <button class="icon-button" id="infoBtn" type="button" aria-label="Conversation details"><i class="bi bi-info-circle"></i></button>
+            </header>
+            <div class="chat-empty" id="chatEmpty">
+              <i class="bi bi-chat-dots"></i>
+              <h2>Your messages</h2>
+              <p>Send a private note to someone you follow.</p>
+              <button class="button button-primary js-new-message" type="button">Send message</button>
+            </div>
+            <div class="chat-log" id="chatLog" hidden></div>
+            <form class="composer" id="composer">
+              <button class="icon-button" id="emojiBtn" type="button" aria-label="Emoji"><i class="bi bi-emoji-smile"></i></button>
+              <input id="messageInput" type="text" placeholder="Message..." aria-label="Message" autocomplete="off">
+              <button class="icon-button" id="attachBtn" type="button" aria-label="Attach image"><i class="bi bi-paperclip"></i></button>
+              <button class="send" id="sendMessage" type="submit" disabled>Send</button>
+              <input id="attachFile" type="file" accept="image/*" hidden>
+              <div class="emoji-pop" id="emojiPop" hidden></div>
+            </form>
+            <div class="info-panel" id="infoPanel" hidden>
+              <a id="chatProfile" href="profile.html?u=maya.chen">View profile</a>
+              <button type="button" id="clearChat">Clear chat on this device</button>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+  <nav class="bottom-nav" aria-label="Mobile">
+    <a data-nav="home" href="index.html" aria-label="Home"><i class="bi bi-house-door icon-line"></i><i class="bi bi-house-door-fill icon-fill"></i></a>
+    <a data-nav="explore" href="explore.html" aria-label="Explore"><i class="bi bi-compass icon-line"></i><i class="bi bi-compass-fill icon-fill"></i></a>
+    <a data-nav="reels" href="reels.html" aria-label="Reels"><i class="bi bi-camera-reels icon-line"></i><i class="bi bi-camera-reels-fill icon-fill"></i></a>
+    <button class="js-open-create" type="button" aria-label="Create"><i class="bi bi-plus-square"></i></button>
+    <a data-nav="profile" href="profile.html" aria-label="Profile"><img data-me="avatar" src="assets/images/avatar-alex.jpg" alt=""></a>
+  </nav>
+  <div class="overlay" id="newMessage" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="newTitle">
+      <header class="dialog-head"><span></span><h2 id="newTitle">New message</h2><button class="icon-button" id="closeNewMessage" type="button" aria-label="Close"><i class="bi bi-x-lg"></i></button></header>
+      <div class="dialog-body" style="padding:12px 16px 16px">
+        <div class="search-field"><i class="bi bi-search"></i><input id="newMessageSearch" type="search" placeholder="Search accounts" aria-label="Search accounts"></div>
+        <div id="newMessageList" class="search-block"></div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/messages.js"></script>
+</body>
+</html>
